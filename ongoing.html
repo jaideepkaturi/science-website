@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>[Program] — Ongoing Work</title>
+<link rel="stylesheet" href="assets/shared.css" />
+<script>
+  const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{ "palette":"warm","density":"medium" }/*EDITMODE-END*/;
+  (function(){try{const s=JSON.parse(localStorage.getItem('fr_tweaks_v1')||'null')||TWEAK_DEFAULTS;if(s.palette&&s.palette!=='warm')document.documentElement.setAttribute('data-palette',s.palette);if(s.density&&s.density!=='medium')document.documentElement.setAttribute('data-density',s.density);}catch{}})();
+</script>
+</head>
+<body data-page="ongoing">
+
+<header class="page-hero">
+  <div class="wrap">
+    <div class="eyebrow">Ongoing Work · Experiments · Next Steps · Open Questions</div>
+    <h1 class="display" style="font-size:clamp(56px,10vw,160px);margin:24px 0 0">
+      In flight,<br/>
+      <em>right now.</em>
+    </h1>
+    <div class="page-hero-split">
+      <p class="body-lg" style="max-width:560px">
+        [Intro paragraph — what this page is. A living snapshot of experiments
+        running, the next decisions coming up, and questions still open.]
+      </p>
+      <div class="contents">
+        <span class="num-label">CONTENTS</span>
+        <ol>
+          <li><a href="#experiments">01 · Current Experiments</a></li>
+          <li><a href="#next">02 · Next Steps</a></li>
+          <li><a href="#open">03 · Open Questions</a></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- CURRENT EXPERIMENTS -->
+<section class="section" id="experiments">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow-block"><span class="eyebrow">Current Experiments</span><span class="count">01 / 03</span></div>
+      <h2 class="h2 reveal">Running<br/>right now.</h2>
+    </div>
+    <ul class="exp-list">
+      <li class="exp-card">
+        <div class="exp-head">
+          <span class="num-label">EXP-01 · TRACK A</span>
+          <span class="status running">RUNNING</span>
+        </div>
+        <h3 class="h3">[Experiment 01 headline <em>placeholder</em>]</h3>
+        <p class="body">[Two-line description of what is being tested and why. Placeholder.]</p>
+        <div class="exp-progress"><div class="bar"><span style="width:62%"></span></div><span class="num-label">62% · PROJ. END [DATE]</span></div>
+        <div class="exp-meta">
+          <div><span class="num-label">OWNER</span><strong>[Name]</strong></div>
+          <div><span class="num-label">CADENCE</span><strong>[Weekly]</strong></div>
+          <div><span class="num-label">OUTPUT</span><strong>[Dataset / Memo]</strong></div>
+        </div>
+      </li>
+      <li class="exp-card">
+        <div class="exp-head">
+          <span class="num-label">EXP-02 · TRACK A</span>
+          <span class="status running">RUNNING</span>
+        </div>
+        <h3 class="h3">[Experiment 02 headline <em>placeholder</em>]</h3>
+        <p class="body">[Two-line description placeholder.]</p>
+        <div class="exp-progress"><div class="bar"><span style="width:28%"></span></div><span class="num-label">28% · PROJ. END [DATE]</span></div>
+        <div class="exp-meta">
+          <div><span class="num-label">OWNER</span><strong>[Name]</strong></div>
+          <div><span class="num-label">CADENCE</span><strong>[Biweekly]</strong></div>
+          <div><span class="num-label">OUTPUT</span><strong>[Report]</strong></div>
+        </div>
+      </li>
+      <li class="exp-card">
+        <div class="exp-head">
+          <span class="num-label">EXP-03 · TRACK B</span>
+          <span class="status queued">QUEUED</span>
+        </div>
+        <h3 class="h3">[Experiment 03 headline <em>placeholder</em>]</h3>
+        <p class="body">[Two-line description placeholder.]</p>
+        <div class="exp-progress"><div class="bar"><span style="width:0%"></span></div><span class="num-label">0% · START [DATE]</span></div>
+        <div class="exp-meta">
+          <div><span class="num-label">OWNER</span><strong>[Name]</strong></div>
+          <div><span class="num-label">CADENCE</span><strong>[TBD]</strong></div>
+          <div><span class="num-label">OUTPUT</span><strong>[TBD]</strong></div>
+        </div>
+      </li>
+      <li class="exp-card">
+        <div class="exp-head">
+          <span class="num-label">EXP-04 · TRACK B</span>
+          <span class="status blocked">BLOCKED</span>
+        </div>
+        <h3 class="h3">[Experiment 04 headline <em>placeholder</em>]</h3>
+        <p class="body">[Two-line description placeholder. Note what is blocking.]</p>
+        <div class="exp-progress"><div class="bar"><span style="width:15%"></span></div><span class="num-label">BLOCKED ON [DEPENDENCY]</span></div>
+        <div class="exp-meta">
+          <div><span class="num-label">OWNER</span><strong>[Name]</strong></div>
+          <div><span class="num-label">CADENCE</span><strong>[—]</strong></div>
+          <div><span class="num-label">OUTPUT</span><strong>[—]</strong></div>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- NEXT STEPS -->
+<section class="section" id="next">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow-block"><span class="eyebrow">Next Steps</span><span class="count">02 / 03</span></div>
+      <h2 class="h2 reveal">What's<br/><em>next</em>.</h2>
+    </div>
+    <ul class="next-list">
+      <li><div class="n-date">[Q# YY]</div><div class="n-body"><h3 class="h3">[Next step 01 <em>placeholder</em>]</h3><p class="body">[One-line description placeholder.]</p></div><div class="n-dep num-label">[DEP: placeholder]</div></li>
+      <li><div class="n-date">[Q# YY]</div><div class="n-body"><h3 class="h3">[Next step 02 <em>placeholder</em>]</h3><p class="body">[One-line description placeholder.]</p></div><div class="n-dep num-label">[DEP: placeholder]</div></li>
+      <li><div class="n-date">[Q# YY]</div><div class="n-body"><h3 class="h3">[Next step 03 <em>placeholder</em>]</h3><p class="body">[One-line description placeholder.]</p></div><div class="n-dep num-label">[DEP: placeholder]</div></li>
+      <li><div class="n-date">[Q# YY]</div><div class="n-body"><h3 class="h3">[Next step 04 <em>placeholder</em>]</h3><p class="body">[One-line description placeholder.]</p></div><div class="n-dep num-label">[DEP: placeholder]</div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- OPEN QUESTIONS -->
+<section class="section" id="open">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow-block"><span class="eyebrow">Open Questions</span><span class="count">03 / 03</span></div>
+      <h2 class="h2 reveal">Not yet<br/><em>resolved</em>.</h2>
+    </div>
+    <ul class="q-list">
+      <li><span class="q-mark">Q</span><div><h3 class="h3">[Open question 01 placeholder?]</h3><p class="body">[Short framing of why the question matters and how it could be answered.]</p></div></li>
+      <li><span class="q-mark">Q</span><div><h3 class="h3">[Open question 02 placeholder?]</h3><p class="body">[Short framing placeholder.]</p></div></li>
+      <li><span class="q-mark">Q</span><div><h3 class="h3">[Open question 03 placeholder?]</h3><p class="body">[Short framing placeholder.]</p></div></li>
+      <li><span class="q-mark">Q</span><div><h3 class="h3">[Open question 04 placeholder?]</h3><p class="body">[Short framing placeholder.]</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section closer">
+  <div class="wrap">
+    <div class="closer-inner">
+      <span class="eyebrow">Read on</span>
+      <h2 class="h2">Dig into the<br/><em>prior art</em>.</h2>
+      <div class="closer-cta">
+        <a href="literature.html" class="btn btn-accent">Literature <span class="arrow"></span></a>
+        <a href="data-resources.html" class="btn btn-ghost">Data & resources <span class="arrow"></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contents { display: flex; flex-direction: column; gap: 16px; }
+.contents ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; font-family: var(--serif); font-size: 24px; }
+.contents a { color: var(--fg-muted); transition: color .2s; }
+.contents a:hover { color: var(--accent); font-style: italic; }
+
+.exp-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.exp-card { border: 1px solid var(--line); background: var(--bg-elev); padding: 32px; display: flex; flex-direction: column; gap: 20px; }
+.exp-head { display: flex; justify-content: space-between; align-items: center; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+.status { font-family: var(--mono); font-size: 10px; letter-spacing: 0.14em; padding: 4px 10px; border: 1px solid currentColor; }
+.status.running { color: var(--accent); }
+.status.queued { color: var(--fg-muted); }
+.status.blocked { color: #c04848; }
+.exp-progress { display: flex; flex-direction: column; gap: 8px; }
+.bar { height: 2px; background: var(--line-strong); position: relative; }
+.bar span { position: absolute; left: 0; top: 0; height: 100%; background: var(--accent); }
+.exp-meta { margin-top: auto; padding-top: 16px; border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.exp-meta > div { display: flex; flex-direction: column; gap: 4px; }
+.exp-meta strong { font-family: var(--serif); font-weight: 400; font-size: 15px; color: var(--fg); }
+
+.next-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.next-list li { display: grid; grid-template-columns: 120px 1fr 200px; gap: 32px; padding: 28px 0; border-bottom: 1px solid var(--line); align-items: start; }
+.n-date { font-family: var(--serif); font-style: italic; font-size: 24px; color: var(--accent); }
+.n-body h3 { margin-bottom: 6px; }
+.n-dep { text-align: right; padding-top: 12px; }
+
+.q-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-top: 1px solid var(--line); }
+.q-list li { display: grid; grid-template-columns: 60px 1fr; gap: 24px; padding: 32px 32px 32px 0; border-bottom: 1px solid var(--line); align-items: start; }
+.q-list li:nth-child(odd) { border-right: 1px solid var(--line); padding-right: 32px; }
+.q-list li:nth-child(even) { padding-left: 32px; padding-right: 0; }
+.q-mark { font-family: var(--serif); font-style: italic; font-size: 40px; color: var(--accent); line-height: 1; }
+.q-list h3 { margin-bottom: 8px; }
+
+@media (max-width: 900px) {
+  .exp-list { grid-template-columns: 1fr; }
+  .next-list li { grid-template-columns: 1fr; gap: 8px; }
+  .n-dep { text-align: left; padding-top: 0; }
+  .q-list { grid-template-columns: 1fr; }
+  .q-list li:nth-child(odd), .q-list li:nth-child(even) { border-right: 0; padding: 24px 0; }
+}
+</style>
+
+<script src="assets/inject-nav.js"></script>
+<script src="assets/tweaks.js"></script>
+</body>
+</html>

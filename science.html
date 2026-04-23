@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>[Program] — Science</title>
+<link rel="stylesheet" href="assets/shared.css" />
+<script>
+  const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{ "palette":"warm","density":"medium" }/*EDITMODE-END*/;
+  (function(){try{const s=JSON.parse(localStorage.getItem('fr_tweaks_v1')||'null')||TWEAK_DEFAULTS;if(s.palette&&s.palette!=='warm')document.documentElement.setAttribute('data-palette',s.palette);if(s.density&&s.density!=='medium')document.documentElement.setAttribute('data-density',s.density);}catch{}})();
+</script>
+</head>
+<body data-page="science">
+
+<header class="page-hero">
+  <div class="wrap">
+    <div class="eyebrow">Science · Framework · Mechanism · Hypotheses</div>
+    <h1 class="display" style="font-size:clamp(56px,10vw,160px);margin:24px 0 0">
+      [Science<br/>headline<br/><em>placeholder.</em>]
+    </h1>
+    <div class="page-hero-split">
+      <p class="body-lg" style="max-width:560px">
+        [Opening statement of the scientific framework. Replace with approved
+        copy. 3–4 lines is ideal for editorial balance.]
+      </p>
+      <div class="contents">
+        <span class="num-label">CONTENTS</span>
+        <ol>
+          <li><a href="#framework">01 · Framework</a></li>
+          <li><a href="#mechanism">02 · Mechanism</a></li>
+          <li><a href="#hypotheses">03 · Hypotheses</a></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="section method" id="framework">
+  <div class="wrap">
+    <div class="method-grid">
+      <div class="method-meta">
+        <span class="num-label">SECTION / 01</span>
+        <h2 class="h2">Framework.</h2>
+      </div>
+      <div class="method-body">
+        <p class="body-lg">[Framework narrative placeholder. Replace with the theoretical basis for the program — governing physics, scale, assumptions.]</p>
+        <div class="txt-ph block" style="margin-top:24px"><strong>Framework definition</strong>[Replace with 1–2 paragraphs defining the conceptual framework.]</div>
+        <div class="img-ph" style="aspect-ratio:16/8;margin-top:32px"><span class="cap">[Framework diagram placeholder]</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section method" id="mechanism">
+  <div class="wrap">
+    <div class="method-grid">
+      <div class="method-meta">
+        <span class="num-label">SECTION / 02</span>
+        <h2 class="h2">Mechanism.</h2>
+      </div>
+      <div class="method-body">
+        <p class="body-lg">[Mechanism narrative. Replace with the step-by-step physical / chemical mechanism the program relies on.]</p>
+        <ol class="mech-list">
+          <li><strong>Step 01</strong><span>[Placeholder — describe the first phase of the mechanism.]</span></li>
+          <li><strong>Step 02</strong><span>[Placeholder — describe the second phase.]</span></li>
+          <li><strong>Step 03</strong><span>[Placeholder — describe the third phase.]</span></li>
+          <li><strong>Step 04</strong><span>[Placeholder — describe the closing phase.]</span></li>
+        </ol>
+        <div class="img-ph" style="aspect-ratio:16/8;margin-top:32px"><span class="cap">[Mechanism schematic]</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section method" id="hypotheses">
+  <div class="wrap">
+    <div class="method-grid">
+      <div class="method-meta">
+        <span class="num-label">SECTION / 03</span>
+        <h2 class="h2">Hypotheses.</h2>
+      </div>
+      <div class="method-body">
+        <p class="body-lg">[Hypothesis framing. What is the program testing? State the null and alternative forms if relevant.]</p>
+        <ul class="hyp-list">
+          <li>
+            <div class="h-tag">H1</div>
+            <div class="h-body">
+              <h3 class="h3">[Hypothesis 01 headline]</h3>
+              <p class="body">[Short placeholder body — testable prediction and the observable that would confirm or reject it.]</p>
+            </div>
+            <div class="h-state">PLACEHOLDER</div>
+          </li>
+          <li>
+            <div class="h-tag">H2</div>
+            <div class="h-body">
+              <h3 class="h3">[Hypothesis 02 headline]</h3>
+              <p class="body">[Short placeholder body.]</p>
+            </div>
+            <div class="h-state">PLACEHOLDER</div>
+          </li>
+          <li>
+            <div class="h-tag">H3</div>
+            <div class="h-body">
+              <h3 class="h3">[Hypothesis 03 headline]</h3>
+              <p class="body">[Short placeholder body.]</p>
+            </div>
+            <div class="h-state">PLACEHOLDER</div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section closer">
+  <div class="wrap">
+    <div class="closer-inner">
+      <span class="eyebrow">Next</span>
+      <h2 class="h2">See how the<br/>science <em>runs</em>.</h2>
+      <div class="closer-cta">
+        <a href="program.html" class="btn btn-accent">Program <span class="arrow"></span></a>
+        <a href="literature.html" class="btn btn-ghost">Literature <span class="arrow"></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contents { display: flex; flex-direction: column; gap: 16px; }
+.contents ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; font-family: var(--serif); font-size: 24px; }
+.contents a { color: var(--fg-muted); transition: color .2s; }
+.contents a:hover { color: var(--accent); font-style: italic; }
+.method-grid { display: grid; grid-template-columns: 340px 1fr; gap: 96px; align-items: start; }
+.method-meta { position: sticky; top: 120px; display: flex; flex-direction: column; gap: 24px; }
+.method-meta h2 { margin: 0; }
+.mech-list { list-style: none; margin: 24px 0 0; padding: 0; display: flex; flex-direction: column; gap: 16px; border-top: 1px solid var(--line); }
+.mech-list li { display: grid; grid-template-columns: 120px 1fr; gap: 24px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.mech-list strong { font-family: var(--mono); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); font-weight: 500; }
+.mech-list span { color: var(--fg); font-size: 16px; line-height: 1.6; }
+.hyp-list { list-style: none; margin: 24px 0 0; padding: 0; border-top: 1px solid var(--line); }
+.hyp-list li { display: grid; grid-template-columns: 60px 1fr 140px; gap: 32px; padding: 32px 0; border-bottom: 1px solid var(--line); align-items: start; }
+.h-tag { font-family: var(--serif); font-style: italic; font-size: 32px; color: var(--accent); line-height: 1; }
+.h-body h3 { margin-bottom: 8px; }
+.h-state { font-family: var(--mono); font-size: 10px; letter-spacing: 0.14em; color: var(--fg-dim); text-align: right; padding-top: 12px; }
+@media (max-width: 900px) {
+  .method-grid { grid-template-columns: 1fr; gap: 32px; }
+  .method-meta { position: static; }
+  .hyp-list li { grid-template-columns: 1fr; gap: 12px; }
+  .h-state { text-align: left; padding-top: 0; }
+}
+</style>
+
+<script src="assets/inject-nav.js"></script>
+<script src="assets/tweaks.js"></script>
+</body>
+</html>

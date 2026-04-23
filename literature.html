@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>[Program] — Literature</title>
+<link rel="stylesheet" href="assets/shared.css" />
+<script>
+  const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{ "palette":"warm","density":"medium" }/*EDITMODE-END*/;
+  (function(){try{const s=JSON.parse(localStorage.getItem('fr_tweaks_v1')||'null')||TWEAK_DEFAULTS;if(s.palette&&s.palette!=='warm')document.documentElement.setAttribute('data-palette',s.palette);if(s.density&&s.density!=='medium')document.documentElement.setAttribute('data-density',s.density);}catch{}})();
+</script>
+</head>
+<body data-page="literature">
+
+<header class="page-hero">
+  <div class="wrap">
+    <div class="eyebrow">Literature · Annotated References · Prior Art</div>
+    <h1 class="display" style="font-size:clamp(56px,10vw,160px);margin:24px 0 0">
+      What's<br/><em>already known</em>.
+    </h1>
+    <div class="page-hero-split">
+      <p class="body-lg" style="max-width:560px">
+        [Intro paragraph — scope of the literature review, how entries are
+        annotated, and what is explicitly excluded. Placeholder.]
+      </p>
+      <div class="pub-counts">
+        <div><span class="num-label">JOURNAL</span><strong>[##]</strong></div>
+        <div><span class="num-label">CONFERENCE</span><strong>[##]</strong></div>
+        <div><span class="num-label">INTERNAL</span><strong>[##]</strong></div>
+        <div><span class="num-label">PATENTS</span><strong>[##]</strong></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="wrap">
+    <div class="pub-filter">
+      <span class="num-label">THEME</span>
+      <button class="pill on" data-t="all">All</button>
+      <button class="pill" data-t="framework">Framework</button>
+      <button class="pill" data-t="mechanism">Mechanism</button>
+      <button class="pill" data-t="field">Field / Pilot</button>
+      <button class="pill" data-t="model">Modeling</button>
+    </div>
+
+    <ul class="lit-list">
+      <li class="lit-row" data-theme="framework">
+        <div class="lit-year">[YYYY]</div>
+        <div class="lit-body">
+          <div class="num-label">[VENUE · CITATION KEY]</div>
+          <h3 class="h3">[Reference 01 <em>title placeholder</em>]</h3>
+          <div class="lit-authors">[Author A.], [Author B.], et al.</div>
+          <p class="body lit-annot">[Annotation placeholder — your team's 1–3 sentence gloss on why this reference matters, what it concludes, and how it informs our program.]</p>
+        </div>
+        <div class="lit-cta">
+          <a href="#">PDF ↗</a>
+          <a href="#">DOI ↗</a>
+        </div>
+      </li>
+      <li class="lit-row" data-theme="mechanism">
+        <div class="lit-year">[YYYY]</div>
+        <div class="lit-body">
+          <div class="num-label">[VENUE · CITATION KEY]</div>
+          <h3 class="h3">[Reference 02 <em>title placeholder</em>]</h3>
+          <div class="lit-authors">[Author A.], [Author B.]</div>
+          <p class="body lit-annot">[Annotation placeholder.]</p>
+        </div>
+        <div class="lit-cta"><a href="#">PDF ↗</a></div>
+      </li>
+      <li class="lit-row" data-theme="field">
+        <div class="lit-year">[YYYY]</div>
+        <div class="lit-body">
+          <div class="num-label">[VENUE · CITATION KEY]</div>
+          <h3 class="h3">[Reference 03 <em>title placeholder</em>]</h3>
+          <div class="lit-authors">[Author A.], et al.</div>
+          <p class="body lit-annot">[Annotation placeholder.]</p>
+        </div>
+        <div class="lit-cta"><a href="#">PDF ↗</a></div>
+      </li>
+      <li class="lit-row" data-theme="model">
+        <div class="lit-year">[YYYY]</div>
+        <div class="lit-body">
+          <div class="num-label">[VENUE · CITATION KEY]</div>
+          <h3 class="h3">[Reference 04 <em>title placeholder</em>]</h3>
+          <div class="lit-authors">[Author A.], [Author B.], [Author C.]</div>
+          <p class="body lit-annot">[Annotation placeholder.]</p>
+        </div>
+        <div class="lit-cta"><a href="#">PDF ↗</a><a href="#">CODE ↗</a></div>
+      </li>
+      <li class="lit-row" data-theme="mechanism">
+        <div class="lit-year">[YYYY]</div>
+        <div class="lit-body">
+          <div class="num-label">[VENUE · CITATION KEY]</div>
+          <h3 class="h3">[Reference 05 <em>title placeholder</em>]</h3>
+          <div class="lit-authors">[Author A.], et al.</div>
+          <p class="body lit-annot">[Annotation placeholder.]</p>
+        </div>
+        <div class="lit-cta"><a href="#">PDF ↗</a></div>
+      </li>
+      <li class="lit-row" data-theme="field">
+        <div class="lit-year">[YYYY]</div>
+        <div class="lit-body">
+          <div class="num-label">[VENUE · CITATION KEY]</div>
+          <h3 class="h3">[Reference 06 <em>title placeholder</em>]</h3>
+          <div class="lit-authors">[Author A.], [Author B.]</div>
+          <p class="body lit-annot">[Annotation placeholder.]</p>
+        </div>
+        <div class="lit-cta"><a href="#">PDF ↗</a></div>
+      </li>
+      <li class="lit-row" data-theme="framework">
+        <div class="lit-year">[YYYY]</div>
+        <div class="lit-body">
+          <div class="num-label">[VENUE · CITATION KEY]</div>
+          <h3 class="h3">[Reference 07 <em>title placeholder</em>]</h3>
+          <div class="lit-authors">[Author A.]</div>
+          <p class="body lit-annot">[Annotation placeholder.]</p>
+        </div>
+        <div class="lit-cta"><a href="#">PDF ↗</a></div>
+      </li>
+    </ul>
+
+    <div class="pub-foot">
+      <p class="body" style="max-width:640px">[Closing note placeholder — export format, how to request additions, review cadence.]</p>
+      <a href="#" class="btn btn-ghost">Export BibTeX <span class="arrow"></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section closer">
+  <div class="wrap">
+    <div class="closer-inner">
+      <span class="eyebrow">Next</span>
+      <h2 class="h2">Files, dashboards,<br/>SharePoint.</h2>
+      <div class="closer-cta">
+        <a href="data-resources.html" class="btn btn-accent">Data & resources <span class="arrow"></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.pub-counts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.pub-counts > div { padding: 24px 16px 24px 0; display: flex; flex-direction: column; gap: 6px; border-right: 1px solid var(--line); }
+.pub-counts > div:last-child { border-right: 0; padding-right: 0; }
+.pub-counts > div:not(:first-child) { padding-left: 16px; }
+.pub-counts strong { font-family: var(--serif); font-size: 40px; color: var(--accent); font-weight: 400; line-height: 1; font-feature-settings: 'tnum'; }
+
+.pub-filter { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding-bottom: 32px; border-bottom: 1px solid var(--line); margin-bottom: 32px; }
+
+.lit-list { list-style: none; margin: 0; padding: 0; }
+.lit-row { display: grid; grid-template-columns: 120px 1fr auto; gap: 48px; align-items: start; padding: 32px 0; border-bottom: 1px solid var(--line); transition: background .25s var(--ease); }
+.lit-row:hover { background: color-mix(in srgb, var(--accent) 5%, transparent); }
+.lit-row:hover em { color: var(--accent); }
+.lit-year { font-family: var(--serif); font-style: italic; font-size: 40px; color: var(--fg-muted); line-height: 1; font-feature-settings: 'tnum'; }
+.lit-row:hover .lit-year { color: var(--accent); }
+.lit-body { display: flex; flex-direction: column; gap: 8px; }
+.lit-authors { font-size: 13px; color: var(--fg-muted); }
+.lit-annot { margin-top: 8px; max-width: 760px; }
+.lit-cta { display: flex; gap: 16px; padding-top: 24px; }
+.lit-cta a { font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em; color: var(--fg-muted); transition: color .2s; }
+.lit-cta a:hover { color: var(--accent); }
+
+.pub-foot { display: flex; justify-content: space-between; align-items: end; margin-top: 64px; gap: 32px; }
+
+@media (max-width: 900px) {
+  .pub-counts { grid-template-columns: repeat(2, 1fr); }
+  .pub-counts > div:nth-child(2n) { border-right: 0; }
+  .lit-row { grid-template-columns: 1fr; gap: 12px; }
+  .lit-cta { padding-top: 0; }
+}
+</style>
+
+<script src="assets/inject-nav.js"></script>
+<script src="assets/tweaks.js"></script>
+<script>
+document.querySelectorAll('.pill').forEach(p => p.addEventListener('click', () => {
+  document.querySelectorAll('.pill').forEach(x => x.classList.remove('on'));
+  p.classList.add('on');
+  const t = p.dataset.t;
+  document.querySelectorAll('.lit-row').forEach(r => {
+    r.style.display = (t === 'all' || r.dataset.theme === t) ? '' : 'none';
+  });
+}));
+</script>
+</body>
+</html>

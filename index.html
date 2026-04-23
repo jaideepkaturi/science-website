@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>[Program] — Home</title>
+<link rel="stylesheet" href="assets/shared.css" />
+<script>
+  const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
+    "palette": "warm",
+    "density": "tight"
+  }/*EDITMODE-END*/;
+  (function(){try{const s=JSON.parse(localStorage.getItem('fr_tweaks_v1')||'null')||TWEAK_DEFAULTS;if(s.palette&&s.palette!=='warm')document.documentElement.setAttribute('data-palette',s.palette);if(s.density&&s.density!=='medium')document.documentElement.setAttribute('data-density',s.density);}catch{}})();
+</script>
+</head>
+<body data-page="home">
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-meta">
+      <div class="eyebrow">[Internal R&D Program · Est. YYYY]</div>
+      <div class="eyebrow" style="text-align:right">[Basin / Asset scope]</div>
+    </div>
+
+    <h1 class="display hero-title">
+      [Hero<br/>
+      headline<br/>
+      <em>goes here.</em>]
+    </h1>
+
+    <div class="hero-split">
+      <p class="body-lg hero-lede">
+        [One-paragraph why-it-matters statement. Replace on work device with approved
+        framing — the problem we're addressing and why now. Keep it to 3–4 lines.]
+      </p>
+      <div class="hero-cta">
+        <a href="results.html" class="btn btn-accent">Results <span class="arrow"></span></a>
+        <a href="science.html" class="btn btn-ghost">The science <span class="arrow"></span></a>
+      </div>
+    </div>
+
+    <figure class="hero-canvas-wrap reveal">
+      <div class="canvas-frame">
+        <canvas class="fracture-canvas" aria-label="Animated fracture network diagram"></canvas>
+        <div class="canvas-legend">
+          <div class="legend-row"><span class="dot dep"></span>[Depleted network]</div>
+          <div class="legend-row"><span class="dot act"></span>[Rejuvenated pathway]</div>
+          <div class="legend-row"><span class="dot pro"></span>[Mobile proppant]</div>
+        </div>
+        <div class="canvas-scrub">
+          <span class="num-label">T₀</span>
+          <input type="range" min="0" max="1" step="0.01" value="0" data-scrub />
+          <span class="num-label">T₁</span>
+        </div>
+      </div>
+      <figcaption class="num-label" style="margin-top:16px;display:flex;justify-content:space-between">
+        <span>FIG. 01 — [Placeholder caption · replace]</span>
+        <span>CLICK OR DRAG TO REPLAY ↻</span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <div class="hero-marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>[KEYWORD 01]</span><span>◆</span>
+      <span>[KEYWORD 02]</span><span>◆</span>
+      <span>[KEYWORD 03]</span><span>◆</span>
+      <span>[KEYWORD 04]</span><span>◆</span>
+      <span>[KEYWORD 05]</span><span>◆</span>
+      <span>[KEYWORD 06]</span><span>◆</span>
+      <span>[KEYWORD 01]</span><span>◆</span>
+      <span>[KEYWORD 02]</span><span>◆</span>
+      <span>[KEYWORD 03]</span><span>◆</span>
+      <span>[KEYWORD 04]</span><span>◆</span>
+      <span>[KEYWORD 05]</span><span>◆</span>
+      <span>[KEYWORD 06]</span><span>◆</span>
+    </div>
+  </div>
+</header>
+
+<!-- WHY IT MATTERS -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow-block">
+        <span class="eyebrow">Why It Matters</span>
+        <span class="count">01 / 03</span>
+      </div>
+      <h2 class="h2 reveal">[Framing<br/>headline for<br/><em>why it matters</em>.]</h2>
+    </div>
+
+    <div class="problem-grid">
+      <div class="stat-card reveal">
+        <div class="stat-num">[##]<span class="pct">%</span></div>
+        <div class="stat-line"></div>
+        <div class="stat-label">[Short caption for headline figure — replace with approved stat.]</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-num">[##]<span class="pct">%</span></div>
+        <div class="stat-line"></div>
+        <div class="stat-label">[Short caption for headline figure — replace.]</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-num">[#]<span class="unit">X</span></div>
+        <div class="stat-line"></div>
+        <div class="stat-label">[Short caption for headline figure — replace.]</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-num">[$##]<span class="unit">M</span></div>
+        <div class="stat-line"></div>
+        <div class="stat-label">[Short caption for headline figure — replace.]</div>
+      </div>
+    </div>
+
+    <div class="problem-essay reveal">
+      <p class="body-lg">
+        [Supporting paragraph that explains the significance of the headline
+        figures. Replace with approved copy. Keep to 4–6 lines for editorial rhythm.]
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- QUICK NAV INTO SITE -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow-block">
+        <span class="eyebrow">Navigate</span>
+        <span class="count">02 / 03</span>
+      </div>
+      <h2 class="h2 reveal">Six places<br/>to go <em>next</em>.</h2>
+    </div>
+
+    <ol class="nav-grid">
+      <li class="nav-item reveal">
+        <a href="science.html">
+          <div class="ni-num">02</div>
+          <div class="ni-body">
+            <h3 class="h3">Science</h3>
+            <p class="body">[Framework, mechanism, hypotheses. One sentence placeholder.]</p>
+          </div>
+          <div class="ni-arrow">↗</div>
+        </a>
+      </li>
+      <li class="nav-item reveal">
+        <a href="program.html">
+          <div class="ni-num">03</div>
+          <div class="ni-body">
+            <h3 class="h3">Program</h3>
+            <p class="body">[Tracks A/B, deliverables, milestones, success criteria.]</p>
+          </div>
+          <div class="ni-arrow">↗</div>
+        </a>
+      </li>
+      <li class="nav-item reveal">
+        <a href="results.html">
+          <div class="ni-num">04</div>
+          <div class="ni-body">
+            <h3 class="h3">Results</h3>
+            <p class="body">[Curated findings, key figures, interpretation.]</p>
+          </div>
+          <div class="ni-arrow">↗</div>
+        </a>
+      </li>
+      <li class="nav-item reveal">
+        <a href="ongoing.html">
+          <div class="ni-num">05</div>
+          <div class="ni-body">
+            <h3 class="h3">Ongoing Work</h3>
+            <p class="body">[Current experiments, next steps, open questions.]</p>
+          </div>
+          <div class="ni-arrow">↗</div>
+        </a>
+      </li>
+      <li class="nav-item reveal">
+        <a href="literature.html">
+          <div class="ni-num">06</div>
+          <div class="ni-body">
+            <h3 class="h3">Literature</h3>
+            <p class="body">[Annotated references, prior art.]</p>
+          </div>
+          <div class="ni-arrow">↗</div>
+        </a>
+      </li>
+      <li class="nav-item reveal">
+        <a href="data-resources.html">
+          <div class="ni-num">07</div>
+          <div class="ni-body">
+            <h3 class="h3">Data & Resources</h3>
+            <p class="body">[SharePoint links, reports, dashboards.]</p>
+          </div>
+          <div class="ni-arrow">↗</div>
+        </a>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section closer">
+  <div class="wrap">
+    <div class="closer-inner reveal">
+      <span class="eyebrow">Team Contacts</span>
+      <h2 class="display" style="font-size:clamp(56px,9vw,150px)">
+        Questions?<br/>
+        <em>Reach out.</em>
+      </h2>
+      <p class="body-lg" style="max-width:720px">
+        [One-line invite for collaboration / internal contact. Primary contacts are listed in the footer below; fuller roster is on your SharePoint.]
+      </p>
+      <div class="closer-cta">
+        <a href="/cdn-cgi/l/email-protection#306b5c55515470535f5d40515e491e5548515d405c556d" class="btn btn-accent">[program-lead@company] <span class="arrow"></span></a>
+        <a href="data-resources.html" class="btn btn-ghost">SharePoint & dashboards <span class="arrow"></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.hero { padding-top: 180px; padding-bottom: 0; position: relative; overflow: hidden; }
+.hero-meta { display: flex; justify-content: space-between; margin-bottom: 80px; }
+.hero-title { margin: 0; max-width: 1200px; }
+.hero-split {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 64px; margin-top: 64px; align-items: end;
+  padding-bottom: 96px; border-bottom: 1px solid var(--line);
+}
+.hero-lede { max-width: 520px; margin: 0; }
+.hero-cta { display: flex; gap: 12px; justify-content: flex-end; flex-wrap: wrap; }
+.hero-canvas-wrap { padding: 80px 0 40px; }
+.canvas-frame {
+  position: relative;
+  border: 1px solid var(--line);
+  background: linear-gradient(180deg, var(--bg-elev) 0%, var(--bg) 100%);
+  overflow: hidden;
+}
+.fracture-canvas { display: block; width: 100%; height: 520px; cursor: pointer; }
+.canvas-legend {
+  position: absolute; top: 72px; left: 20px;
+  display: flex; flex-direction: column; gap: 6px;
+  font-family: var(--mono); font-size: 10px;
+  color: var(--fg-muted); letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.legend-row { display: flex; align-items: center; gap: 10px; }
+.dot { width: 8px; height: 8px; display: inline-block; border-radius: 50%; }
+.dot.dep { background: var(--fg-muted); opacity: .4; }
+.dot.act { background: var(--accent); }
+.dot.pro { background: var(--accent); box-shadow: 0 0 6px var(--accent); }
+.canvas-scrub {
+  position: absolute; bottom: 20px; left: 20px; right: 20px;
+  display: grid; grid-template-columns: auto 1fr auto;
+  gap: 16px; align-items: center;
+}
+.canvas-scrub input[type=range] {
+  appearance: none; -webkit-appearance: none;
+  height: 1px; background: var(--line-strong); outline: none;
+}
+.canvas-scrub input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 12px; height: 12px;
+  background: var(--accent); border: 1px solid var(--accent);
+  cursor: pointer; border-radius: 0;
+}
+.canvas-scrub input[type=range]::-moz-range-thumb {
+  width: 12px; height: 12px;
+  background: var(--accent); border: 1px solid var(--accent);
+  border-radius: 0; cursor: pointer;
+}
+
+.hero-marquee {
+  margin-top: 40px; padding: 24px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  overflow: hidden;
+}
+.marquee-track {
+  display: flex; gap: 48px;
+  font-family: var(--mono); font-size: 12px;
+  letter-spacing: 0.16em; color: var(--fg-muted);
+  white-space: nowrap;
+  animation: marquee 50s linear infinite;
+}
+.marquee-track > * { flex-shrink: 0; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+
+.problem-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 32px; margin-bottom: 96px;
+}
+.stat-card {
+  border-top: 1px solid var(--line-strong);
+  padding-top: 24px; display: flex; flex-direction: column; gap: 20px;
+}
+.stat-num {
+  font-family: var(--serif);
+  font-size: clamp(56px, 6vw, 96px);
+  line-height: 1; letter-spacing: -0.03em;
+  color: var(--accent); font-feature-settings: 'tnum';
+}
+.stat-num .pct, .stat-num .unit {
+  font-size: 0.45em; color: var(--fg-muted);
+  margin-left: 6px; font-style: italic;
+}
+.stat-line { width: 40px; height: 1px; background: var(--fg-muted); }
+.stat-label { font-size: 14px; line-height: 1.5; color: var(--fg); max-width: 240px; }
+.problem-essay { max-width: 780px; margin-left: calc(200px + 48px); }
+
+.nav-grid {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(2, 1fr);
+  border-top: 1px solid var(--line);
+}
+.nav-item { border-bottom: 1px solid var(--line); }
+.nav-item:nth-child(odd) { border-right: 1px solid var(--line); }
+.nav-item a {
+  display: grid;
+  grid-template-columns: 80px 1fr 40px;
+  gap: 32px; align-items: center;
+  padding: 40px 32px;
+  transition: background 0.3s var(--ease);
+}
+.nav-item a:hover { background: color-mix(in srgb, var(--accent) 6%, transparent); }
+.nav-item a:hover h3 { color: var(--accent); }
+.nav-item a:hover .ni-arrow { color: var(--accent); transform: translateX(4px); }
+.ni-num {
+  font-family: var(--mono); font-size: 12px;
+  letter-spacing: 0.14em; color: var(--fg-muted);
+}
+.ni-body { display: flex; flex-direction: column; gap: 6px; }
+.ni-arrow {
+  font-family: var(--mono); font-size: 18px;
+  color: var(--fg-muted); transition: all 0.25s var(--ease);
+}
+
+@media (max-width: 900px) {
+  .hero-meta { flex-direction: column; gap: 8px; margin-bottom: 48px; }
+  .hero-split { grid-template-columns: 1fr; gap: 32px; }
+  .hero-cta { justify-content: flex-start; }
+  .fracture-canvas { height: 360px; }
+  .canvas-legend { display: none; }
+  .problem-grid { grid-template-columns: 1fr 1fr; }
+  .problem-essay { margin-left: 0; }
+  .nav-grid { grid-template-columns: 1fr; }
+  .nav-item:nth-child(odd) { border-right: 0; }
+}
+</style>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="assets/inject-nav.js"></script>
+<script src="assets/tweaks.js"></script>
+<script src="assets/fracture.js"></script>
+</body>
+</html>

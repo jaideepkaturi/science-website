@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>[Program] — Results</title>
+<link rel="stylesheet" href="assets/shared.css" />
+<script>
+  const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{ "palette":"warm","density":"medium" }/*EDITMODE-END*/;
+  (function(){try{const s=JSON.parse(localStorage.getItem('fr_tweaks_v1')||'null')||TWEAK_DEFAULTS;if(s.palette&&s.palette!=='warm')document.documentElement.setAttribute('data-palette',s.palette);if(s.density&&s.density!=='medium')document.documentElement.setAttribute('data-density',s.density);}catch{}})();
+</script>
+</head>
+<body data-page="results">
+
+<header class="page-hero">
+  <div class="wrap">
+    <div class="eyebrow">Results · Curated Findings · Key Figures</div>
+    <h1 class="display" style="font-size:clamp(56px,10vw,160px);margin:24px 0 0">
+      [Findings<br/>that have<br/><em>landed</em>.]
+    </h1>
+    <div class="page-hero-split">
+      <p class="body-lg" style="max-width:560px">
+        [Intro paragraph — frame what's curated here vs. what is still in flight on the Ongoing Work page. Placeholder.]
+      </p>
+      <div class="pub-counts">
+        <div><span class="num-label">FINDINGS</span><strong>[##]</strong></div>
+        <div><span class="num-label">FIGURES</span><strong>[##]</strong></div>
+        <div><span class="num-label">TRACK A</span><strong>[##]</strong></div>
+        <div><span class="num-label">TRACK B</span><strong>[##]</strong></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- FEATURED RESULT -->
+<section class="section featured">
+  <div class="wrap">
+    <div class="feat-grid">
+      <div class="feat-media">
+        <div class="img-ph" style="aspect-ratio:5/6"><span class="cap">[Key figure placeholder]</span></div>
+        <div class="feat-caption num-label">FIG. 01 · [PLACEHOLDER CAPTION]</div>
+      </div>
+      <div class="feat-body">
+        <span class="num-label">FINDING · 01 / [##] · [TRACK · YYYY]</span>
+        <h2 class="h2" style="margin:16px 0 24px">[Featured finding<br/><em>headline</em> placeholder.]</h2>
+        <p class="body-lg">
+          [Two to four sentences summarizing the featured finding, its
+          significance, and the observation or dataset that grounds it.
+          Replace with approved copy.]
+        </p>
+        <div class="kpi-row">
+          <div><span class="num-label">METRIC A</span><strong>[##]</strong></div>
+          <div><span class="num-label">METRIC B</span><strong>[##]</strong></div>
+          <div><span class="num-label">METRIC C</span><strong>[##]</strong></div>
+          <div><span class="num-label">METRIC D</span><strong>[##]</strong></div>
+          <div><span class="num-label">METRIC E</span><strong>[##]</strong></div>
+          <div><span class="num-label">METRIC F</span><strong>[##]</strong></div>
+        </div>
+        <div class="feat-cta">
+          <a href="#" class="btn btn-accent">Full write-up ↗ <span class="arrow"></span></a>
+          <a href="data-resources.html" class="btn btn-ghost">Dataset <span class="arrow"></span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS INDEX -->
+<section class="section index">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow-block"><span class="eyebrow">Findings Index</span><span class="count">02 / 02</span></div>
+      <h2 class="h2 reveal">More<br/>findings.</h2>
+    </div>
+
+    <div class="pub-filter" style="padding-bottom:32px;border-bottom:1px solid var(--line);margin-bottom:32px">
+      <span class="num-label">TRACK</span>
+      <button class="pill on" data-f="all">All</button>
+      <button class="pill" data-f="A">Track A</button>
+      <button class="pill" data-f="B">Track B</button>
+    </div>
+
+    <ul class="case-list">
+      <li class="card case-row" data-track="A">
+        <div class="num-label">02 / TRACK A</div>
+        <div class="case-row-title">
+          <div class="h3">[Finding headline <em>placeholder</em>]</div>
+          <div class="body" style="color:var(--fg-muted)">[Short one-line context · placeholder]</div>
+        </div>
+        <div class="case-row-kpi">
+          <div><span class="num-label">METRIC</span><strong>[##]</strong></div>
+          <div><span class="num-label">DATE</span><strong>[YYYY]</strong></div>
+          <div class="arrow-link">↗</div>
+        </div>
+      </li>
+      <li class="card case-row" data-track="A">
+        <div class="num-label">03 / TRACK A</div>
+        <div class="case-row-title">
+          <div class="h3">[Finding headline <em>placeholder</em>]</div>
+          <div class="body" style="color:var(--fg-muted)">[Short one-line context · placeholder]</div>
+        </div>
+        <div class="case-row-kpi">
+          <div><span class="num-label">METRIC</span><strong>[##]</strong></div>
+          <div><span class="num-label">DATE</span><strong>[YYYY]</strong></div>
+          <div class="arrow-link">↗</div>
+        </div>
+      </li>
+      <li class="card case-row" data-track="B">
+        <div class="num-label">04 / TRACK B</div>
+        <div class="case-row-title">
+          <div class="h3">[Finding headline <em>placeholder</em>]</div>
+          <div class="body" style="color:var(--fg-muted)">[Short one-line context · placeholder]</div>
+        </div>
+        <div class="case-row-kpi">
+          <div><span class="num-label">METRIC</span><strong>[##]</strong></div>
+          <div><span class="num-label">DATE</span><strong>[YYYY]</strong></div>
+          <div class="arrow-link">↗</div>
+        </div>
+      </li>
+      <li class="card case-row" data-track="B">
+        <div class="num-label">05 / TRACK B</div>
+        <div class="case-row-title">
+          <div class="h3">[Finding headline <em>placeholder</em>]</div>
+          <div class="body" style="color:var(--fg-muted)">[Short one-line context · placeholder]</div>
+        </div>
+        <div class="case-row-kpi">
+          <div><span class="num-label">METRIC</span><strong>[##]</strong></div>
+          <div><span class="num-label">DATE</span><strong>[YYYY]</strong></div>
+          <div class="arrow-link">↗</div>
+        </div>
+      </li>
+      <li class="card case-row" data-track="A">
+        <div class="num-label">06 / TRACK A</div>
+        <div class="case-row-title">
+          <div class="h3">[Finding headline <em>placeholder</em>]</div>
+          <div class="body" style="color:var(--fg-muted)">[Short one-line context · placeholder]</div>
+        </div>
+        <div class="case-row-kpi">
+          <div><span class="num-label">METRIC</span><strong>[##]</strong></div>
+          <div><span class="num-label">DATE</span><strong>[YYYY]</strong></div>
+          <div class="arrow-link">↗</div>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section closer">
+  <div class="wrap">
+    <div class="closer-inner">
+      <span class="eyebrow">Next</span>
+      <h2 class="h2">See what<br/>we're <em>running</em>.</h2>
+      <div class="closer-cta">
+        <a href="ongoing.html" class="btn btn-accent">Ongoing work <span class="arrow"></span></a>
+        <a href="data-resources.html" class="btn btn-ghost">Data & resources <span class="arrow"></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.pub-counts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.pub-counts > div { padding: 24px 16px 24px 0; display: flex; flex-direction: column; gap: 6px; border-right: 1px solid var(--line); }
+.pub-counts > div:last-child { border-right: 0; padding-right: 0; }
+.pub-counts > div:not(:first-child) { padding-left: 16px; }
+.pub-counts strong { font-family: var(--serif); font-size: 40px; color: var(--accent); font-weight: 400; line-height: 1; font-feature-settings: 'tnum'; }
+
+.featured { padding-top: 120px; }
+.feat-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 80px; align-items: start; }
+.feat-caption { margin-top: 16px; }
+.feat-body { display: flex; flex-direction: column; }
+.kpi-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-top: 40px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.kpi-row > div { padding: 24px 16px; display: flex; flex-direction: column; gap: 8px; border-right: 1px solid var(--line); }
+.kpi-row > div:nth-child(3n) { border-right: 0; }
+.kpi-row > div:nth-child(-n+3) { border-bottom: 1px solid var(--line); }
+.kpi-row strong { font-family: var(--serif); font-size: 32px; line-height: 1; color: var(--accent); font-weight: 400; font-feature-settings: 'tnum'; }
+.feat-cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 32px; }
+
+.pub-filter { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+.case-list { list-style: none; margin: 0; padding: 0; }
+.case-row { grid-template-columns: 180px 1fr 280px !important; gap: 48px !important; align-items: center; padding: 32px 0 !important; cursor: pointer; }
+.case-row:hover em { color: var(--accent); }
+.case-row-title .h3 { margin-bottom: 6px; max-width: 640px; }
+.case-row-kpi { display: grid; grid-template-columns: 1fr 1fr auto; gap: 24px; align-items: center; }
+.case-row-kpi strong { font-family: var(--serif); font-size: 22px; color: var(--accent); font-weight: 400; font-feature-settings: 'tnum'; }
+.case-row-kpi > div:not(.arrow-link) { display: flex; flex-direction: column; gap: 4px; }
+.arrow-link { font-family: var(--mono); font-size: 18px; color: var(--fg-muted); justify-self: end; transition: transform .2s, color .2s; }
+.case-row:hover .arrow-link { color: var(--accent); transform: translateX(4px); }
+
+@media (max-width: 900px) {
+  .pub-counts { grid-template-columns: repeat(2, 1fr); }
+  .pub-counts > div:nth-child(2n) { border-right: 0; }
+  .feat-grid { grid-template-columns: 1fr; gap: 40px; }
+  .kpi-row { grid-template-columns: repeat(2, 1fr); }
+  .kpi-row > div { border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .kpi-row > div:nth-child(2n) { border-right: 0; }
+  .case-row { grid-template-columns: 1fr !important; gap: 16px !important; }
+}
+</style>
+
+<script src="assets/inject-nav.js"></script>
+<script src="assets/tweaks.js"></script>
+<script>
+document.querySelectorAll('.pill').forEach(p => p.addEventListener('click', () => {
+  document.querySelectorAll('.pill').forEach(x => x.classList.remove('on'));
+  p.classList.add('on');
+  const f = p.dataset.f;
+  document.querySelectorAll('.case-row').forEach(r => {
+    r.style.display = (f === 'all' || r.dataset.track === f) ? '' : 'none';
+  });
+}));
+</script>
+</body>
+</html>
